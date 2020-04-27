@@ -2,7 +2,9 @@ Welcome to the dosbox-svn wiki!
 
 # Broken git-svn-ids
 
-The git-svn-id given in commits (e.g. http://svn.code.sf.net/p/dosbox/code-0/dosbox/trunk@1234) leads to a 404.
+The git-svn-id given in the commit text leads to a 404.
+
+For example, http://svn.code.sf.net/p/dosbox/code-0/dosbox/trunk@1234 (as found in  [02f0291](https://github.com/countingpine/dosbox-svn/commit/02f0291)).
 
 It's possible to find the files in the latest commit by browsing to http://svn.code.sf.net/p/dosbox/code-0/dosbox/trunk, but it's not clear how (or whether) you can still use a commit ID somehow.
 
